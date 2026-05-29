@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification - MFA System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📱 OTP Verification</h1>
+            <p>Enter the 6-digit code sent to your email</p>
+        </div>
+        <div class="form-container">
+            <div class="otp-box">
+                🔐
+            </div>
+            <form method="POST">
+                <div class="form-group">
+                    <label>🔢 One-Time Password (OTP)</label>
+                    <input type="text" name="otp" placeholder="Enter 6-digit OTP" maxlength="6" required>
+                </div>
+                
+                <button type="submit" class="btn">✅ Verify OTP</button>
+                
+                <div class="camera-instruction">
+                    💡 Check your TERMINAL window - OTP is printed there (Demo mode)
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
